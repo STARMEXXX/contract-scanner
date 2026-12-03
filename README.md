@@ -4,7 +4,7 @@
 
 <br />
 
-[![Live demo](https://img.shields.io/badge/live%20demo-contract--scanner.vercel.app-2ef2c5?style=flat-square&logo=vercel&logoColor=white)](https://contract-scanner.vercel.app)
+[![Live demo](https://img.shields.io/badge/live%20demo-contract--scanner--app.vercel.app-2ef2c5?style=flat-square&logo=vercel&logoColor=white)](https://contract-scanner-app.vercel.app)
 [![License: MIT](https://img.shields.io/badge/license-MIT-6a7dff?style=flat-square)](LICENSE)
 [![Chains](https://img.shields.io/badge/chains-7%20EVM-c86bff?style=flat-square)](#-supported-chains)
 [![Dependencies](https://img.shields.io/badge/dependencies-0-22e58b?style=flat-square)](#-project-structure)
@@ -12,7 +12,7 @@
 
 **Paste a token address or its Solidity code and see which risky tricks it uses, one check at a time.**
 
-### [🔍 Open the scanner →](https://contract-scanner.vercel.app)
+### [🔍 Open the scanner →](https://contract-scanner-app.vercel.app)
 
 <br />
 
