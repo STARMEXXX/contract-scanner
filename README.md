@@ -9,6 +9,7 @@
 [![Chains](https://img.shields.io/badge/chains-7%20EVM-c86bff?style=flat-square)](#-supported-chains)
 [![Dependencies](https://img.shields.io/badge/dependencies-0-22e58b?style=flat-square)](#-project-structure)
 [![Tests](https://img.shields.io/badge/tests-node%20--test-ffb020?style=flat-square)](#-run-it-locally)
+[![Follow on X](https://img.shields.io/badge/follow-%40starmexxx-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/starmexxx)
 
 **Paste a token address or its Solidity code and see which risky tricks it uses, one check at a time.**
 
@@ -178,4 +179,4 @@ The code checks are pattern-based. A determined scammer can hide a trick in a wa
 
 ## 📄 License
 
-Released under the [MIT License](LICENSE). Address data comes from [GoPlus Security](https://gopluslabs.io).
+Made by [@starmexxx](https://x.com/starmexxx). Released under the [MIT License](LICENSE). Address data comes from [GoPlus Security](https://gopluslabs.io).
