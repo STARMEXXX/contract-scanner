@@ -205,6 +205,8 @@ function updateScore(score, final) {
     if (k < 1) requestAnimationFrame(tick);
   };
   requestAnimationFrame(tick);
+  // Background tabs pause animation frames; make sure the number still lands.
+  setTimeout(() => (num.textContent = score), final ? 560 : 260);
   num.style.color = final ? color : '';
 }
 
